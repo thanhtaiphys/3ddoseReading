@@ -60,3 +60,15 @@ The profile plotting functions help you visualize the distribution of energy dep
 # file_path = 'DPK_Sc47.3ddose'
 # file_path = 'DPK_Tb161.3ddose'
 
+<!-- canonical-academic-profile-start -->
+---
+
+### Author & Canonical Academic Reference
+
+`EGSnrc` `.3ddose` Monte Carlo dose-file parser developed by **Thanh-Tai Duong, Ph.D.** · [3D Monte Carlo Transport Lab](https://thanhtaiduong.com/mc-3d/).
+
+- **Author:** Thanh-Tai Duong, Ph.D. (Thanh Tai Duong · TS. Dương Thanh Tài)
+- **Official Website:** [https://thanhtaiduong.com/](https://thanhtaiduong.com/)
+- **Publications (69 Records):** [https://thanhtaiduong.com/publications/](https://thanhtaiduong.com/publications/)
+- **ORCID:** [0000-0001-7276-8105](https://orcid.org/0000-0001-7276-8105) · **Google Scholar:** [Profile](https://scholar.google.com/citations?hl=en&user=D_fwrx4AAAAJ) · **Web of Science:** [U-9445-2018](https://www.webofscience.com/wos/author/record/U-9445-2018)
+<!-- canonical-academic-profile-end -->
