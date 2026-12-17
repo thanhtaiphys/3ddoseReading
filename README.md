@@ -38,7 +38,7 @@ Designed for **radiotheranostics dose-point-kernel (DPK)** analysis ($^{177}\tex
 ├── notebooks/
 │   └── 3ddoseReading_tutorial.ipynb  # Clean, runnable tutorial notebook
 ├── tests/                 # Parser, CODATA physics, uncertainty, plotting & CLI tests
-├── benchmarks/            # Legacy line.split() vs. vectorized np.fromstring benchmark
+├── benchmarks/            # Legacy float32 line-by-line vs. v2 float64 multi-line parser benchmark
 ├── docs/                  # VMPRI-SQMS Physics & Software Integrity Audit Notes
 ├── .github/workflows/     # Multi-version Python CI (ruff + pytest + demo)
 ├── CITATION.cff           # Machine-readable software citation metadata

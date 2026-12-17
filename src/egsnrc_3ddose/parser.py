@@ -138,7 +138,6 @@ def read_3ddose(
     n_vox = nx * ny * nz
     n_edges = (nx + 1) + (ny + 1) + (nz + 1)
     expected_min = 3 + n_edges + n_vox
-    expected_full = 3 + n_edges + 2 * n_vox
 
     if tokens.size < expected_min:
         raise ValueError(
@@ -154,16 +153,21 @@ def read_3ddose(
     cursor += nz + 1
 
     for axis_name, edges in (("x", x_edges), ("y", y_edges), ("z", z_edges)):
-        if np.any(np.diff(edges) <= 0.0):
-            raise ValueError(f"Voxel boundaries along {axis_name} must be strictly increasing")
+        if not np.all(np.isfinite(edges)) or not np.all(np.diff(edges) > 0.0):
+            raise ValueError(f"Voxel boundaries along {axis_name} must be finite and strictly increasing")
 
     dose = tokens[cursor : cursor + n_vox].astype(dtype, copy=True).reshape((nz, ny, nx))
     cursor += n_vox
 
-    if tokens.size >= expected_full:
+    remaining = tokens.size - cursor
+    if remaining >= n_vox:
         rel_error = tokens[cursor : cursor + n_vox].astype(dtype, copy=True).reshape((nz, ny, nx))
-    else:
+    elif remaining == 0:
         rel_error = np.zeros((nz, ny, nx), dtype=dtype)
+    else:
+        raise ValueError(
+            f"Partially truncated uncertainty block: expected 0 or {n_vox} values, got {remaining}"
+        )
 
     if flip_y:
         dose = np.flip(dose, axis=1).copy()

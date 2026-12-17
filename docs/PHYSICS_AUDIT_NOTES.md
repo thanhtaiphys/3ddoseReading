@@ -21,7 +21,7 @@ In the original 2024 notebook (`backup/original-pre-vmpri-2026-12-17`):
 ## 2. Multi-Line `.3ddose` Stream Parsing & `float64` Precision
 
 - The legacy parser assumed all `nx * ny * nz` dose values resided on line 4 and all uncertainty values on line 5, crashing on multi-line wrapped `.3ddose` files produced by standard EGSnrc / `dosxyznrc` / `egs_brachy` runs.
-- `read_3ddose` now parses arbitrary multi-line token streams in `float64` precision (`~3×` faster than `numpy.fromstring` on 64³ grids) and cross-validates identically against `vmpri_lib.mc_parsers.read_egsnrc_3ddose`.
+- `read_3ddose` now parses arbitrary multi-line token streams in `float64` precision (measured `1.12×–5.84×` faster than legacy `float32` across `16³–64³` grids) and cross-validates identically (`0.0` diff) against `vmpri_lib.mc_parsers.read_egsnrc_3ddose`.
 - Y-axis flipping (`flip_y`) is now explicit and `False` by default (matching native DOSXYZnrc coordinates), with `--flip-y` / `flip_y=True` available when legacy image orientation is needed.
 
 ## 3. Non-Uniform Voxel Grids & Heterogeneous Density Support
