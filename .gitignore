@@ -1,0 +1,23 @@
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+dist/
+build/
+.venv/
+venv/
+.pytest_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+.ipynb_checkpoints/
+
+# Exclude large Monte Carlo binary/ASCII outputs & clinical DICOM data
+*.3ddose
+*.egsphsp*
+*.dcm
+*.DCM
+outputs/
+*.log
+.DS_Store
+Thumbs.db
