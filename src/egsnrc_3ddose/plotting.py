@@ -79,7 +79,7 @@ def plot_orthogonal_slices(
     dpi: int = 300,
 ) -> Path:
     """Plot 3-panel Axial (XY), Coronal (XZ), and Sagittal (YZ) dose slices in cm."""
-    fig, axes = plt.subplots(1, 3, figsize=(15.0, 4.8))
+    fig, axes = plt.subplots(1, 3, figsize=(15.8, 5.0), layout="constrained")
     specs = [
         ("xy", "Axial (XY)"),
         ("xz", "Coronal (XZ)"),

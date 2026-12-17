@@ -1,4 +1,4 @@
-"""Scientific parser benchmark: Legacy Python line.split() vs. Vectorized np.fromstring."""
+"""Scientific parser benchmark: Legacy float32 line-by-line parser vs. v2 multi-line float64 parser."""
 
 from __future__ import annotations
 
@@ -54,7 +54,7 @@ def run_benchmark(grid_sizes: tuple[int, ...] = (16, 32, 64)) -> list[dict[str, 
                     "voxels": n**3,
                     "file_mb": round(fp.stat().st_size / 1_048_576, 2),
                     "legacy_split_ms": round(t_old_ms, 2),
-                    "vectorized_fromstring_ms": round(t_new_ms, 2),
+                    "v2_float64_ms": round(t_new_ms, 2),
                     "speedup_x": round(t_old_ms / max(t_new_ms, 1e-6), 2),
                     "max_rel_diff_vs_f32": round(max_rel, 9),
                 }

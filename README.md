@@ -12,7 +12,7 @@ Designed for **radiotheranostics dose-point-kernel (DPK)** analysis ($^{177}\tex
 
 ## Key Capabilities
 
-- **Standards-compliant `.3ddose` parser (`parser.py`):** Reads both single-line and arbitrarily wrapped multi-line ASCII `.3ddose` files (NRCC Report PIRS-794revB) in full `float64` precision via vectorized `numpy.fromstring`, with strict dimension and monotonicity checks.
+- **Standards-compliant `.3ddose` parser (`parser.py`):** Reads both single-line and arbitrarily wrapped multi-line ASCII `.3ddose` files (NRCC Report PIRS-794revB) in full `float64` precision via fast tokenized NumPy array conversion, with strict dimension and monotonicity checks.
 - **Non-uniform & heterogeneous phantom support (`physics.py`):** Computes exact per-voxel volumes $\Delta x_i \Delta y_j \Delta z_k$ for non-uniform rectilinear grids and supports scalar or 3D heterogeneous mass-density arrays ($\text{kg/m}^3$).
 - **CODATA 2022 exact SI energy integration & uncertainty propagation:**
   - $m_i\;[\text{kg}] = \rho_i\;[\text{kg/m}^3] \times V_i\;[\text{cm}^3] \times 10^{-6}$

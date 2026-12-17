@@ -125,7 +125,7 @@ def read_3ddose(
         raise FileNotFoundError(f".3ddose file not found: {path}")
 
     raw_text = path.read_text(encoding="utf-8", errors="strict")
-    tokens = np.fromstring(raw_text, sep=" ", dtype=np.float64)
+    tokens = np.asarray(raw_text.split(), dtype=np.float64)
     if tokens.size < 3:
         raise ValueError("Invalid .3ddose file: missing (nx, ny, nz) header")
 
