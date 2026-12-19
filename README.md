@@ -1,6 +1,7 @@
 # 3ddoseReading (`egsnrc-3ddose`) — Verified EGSnrc / DOSXYZnrc `.3ddose` Parser, Energy Calculator & Visualizer
 
 [![PyPI](https://img.shields.io/pypi/v/egsnrc-3ddose.svg)](https://pypi.org/project/egsnrc-3ddose/)
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/thanhtaiphys/3ddoseReading/blob/main/notebooks/quickstart_colab.ipynb)
 [![CI](https://github.com/thanhtaiphys/3ddoseReading/actions/workflows/ci.yml/badge.svg)](https://github.com/thanhtaiphys/3ddoseReading/actions/workflows/ci.yml)
 [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
 [![Python 3.10+](https://img.shields.io/badge/Python-3.10%2B-3776AB)](pyproject.toml)
