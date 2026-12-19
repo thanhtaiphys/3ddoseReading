@@ -1,5 +1,7 @@
 # 3ddoseReading (`egsnrc-3ddose`) — Verified EGSnrc / DOSXYZnrc `.3ddose` Parser, Energy Calculator & Visualizer
 
+[![PyPI](https://img.shields.io/pypi/v/egsnrc-3ddose.svg)](https://pypi.org/project/egsnrc-3ddose/)
+[![CI](https://github.com/thanhtaiphys/3ddoseReading/actions/workflows/ci.yml/badge.svg)](https://github.com/thanhtaiphys/3ddoseReading/actions/workflows/ci.yml)
 [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
 [![Python 3.10+](https://img.shields.io/badge/Python-3.10%2B-3776AB)](pyproject.toml)
 [![EGSnrc / DOSXYZnrc](https://img.shields.io/badge/Monte%20Carlo-EGSnrc%20%2F%20DOSXYZnrc-0A66C2)](https://thanhtaiduong.com/research/monte-carlo-simulation-medical-physics-egsnrc-phits-topas/)
@@ -49,6 +51,14 @@ Designed for **radiotheranostics dose-point-kernel (DPK)** analysis ($^{177}\tex
 ---
 
 ## Installation
+
+Install directly from [PyPI](https://pypi.org/project/egsnrc-3ddose/):
+
+```bash
+pip install egsnrc-3ddose
+```
+
+Or install from source for development:
 
 ```bash
 git clone https://github.com/thanhtaiphys/3ddoseReading.git
